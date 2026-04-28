@@ -22,12 +22,30 @@ cd SimpleHash
 python hasher.py path/to/file.iso
 ```
 
+### Directory Scanning
+Scan all files in a folder:
+```bash
+python hasher.py ./my_folder
+```
+
+Scan recursively:
+```bash
+python hasher.py ./my_folder -r
+```
+
+### Export Results
+Save hashes to a text file or JSON:
+```bash
+python hasher.py ./my_folder -o results.json
+python hasher.py ./my_folder -o hashes.txt
+```
+
 ### Specify Algorithm
 ```bash
 python hasher.py path/to/file.iso -a md5
 ```
 
-### Verify Integrity
+### Verify Integrity (Single File)
 ```bash
 python hasher.py path/to/file.iso -c "expected_hash_string"
 ```
